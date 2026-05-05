@@ -1,7 +1,5 @@
 ﻿using APBD_TEST_TEMPLATE.DTOs;
-
-
-namespace TestApbd.Services;
+namespace APBD_TEST_TEMPLATE.Services;
 
 public interface IVendorService
 {
